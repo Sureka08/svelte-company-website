@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	font-family: Inter, Arial, Helvetica, sans-serif;
+	background-color: #f8fafc;
+	color: #0f172a;
+	font-family: 'Space Grotesk', sans-serif;
+}
